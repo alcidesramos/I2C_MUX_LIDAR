@@ -1,0 +1,7 @@
+../Core/LIBRERIAS/VL53L0X/lidarvl53.c:21:6:lidar_init	16	static
+../Core/LIBRERIAS/VL53L0X/lidarvl53.c:49:6:lidar_init_fast	16	static
+../Core/LIBRERIAS/VL53L0X/lidarvl53.c:83:10:lidar_lee_mm	24	static
+../Core/LIBRERIAS/VL53L0X/lidarvl53.c:93:10:lidar_lee_mm_fast	48	static
+../Core/LIBRERIAS/VL53L0X/lidarvl53.c:111:7:lidar_lee_cm	16	static
+../Core/LIBRERIAS/VL53L0X/lidarvl53.c:116:7:lidar_lee_cm_fast	16	static
+../Core/LIBRERIAS/VL53L0X/lidarvl53.c:121:9:lidar_set_dir	24	static
